@@ -345,7 +345,7 @@ async function placeOrder() {
     document.getElementById('orderNote').value = '';
     renderCart();
     let extra = '';
-    if (method === 'QRIS') extra = `<div class="paybox"><b>Scan QRIS untuk membayar</b><img class="qris" src="https://raw.githubusercontent.com/mzikaadesta/smart-ordering/main/WhatsApp%20Image%202026-12-31%20at%2013.26.48.jpeg" alt="QRIS penjual" onerror="this.style.display='none'"><div class="notice">Jika gambar QRIS belum tersedia, minta QRIS resmi kepada penjual. Setelah membayar, tunggu penjual memverifikasi dana masuk.</div></div>`;
+    if (method === 'QRIS') extra = `<div class="paybox"><b>Scan QRIS untuk membayar</b><img class="qris" src=https://github.com/mzikaadesta/SO-VER-2.0/blob/main/WhatsApp%20Image%202026-12-31%20at%2013.26.48.jpeg" alt="QRIS penjual" onerror="this.style.display='none'"><div class="notice">Jika gambar QRIS belum tersedia, minta QRIS resmi kepada penjual. Setelah membayar, tunggu penjual memverifikasi dana masuk.</div></div>`;
     else if (method === 'E-wallet') extra = `<div class="paybox"><b>Tujuan E-wallet</b><p>${merchantEwallet}</p><div class="notice">Selesaikan transfer ke akun penjual. Penjual akan memeriksa dana masuk.</div></div>`;
     else extra = '<div class="paybox">Silakan bayar tunai kepada penjual. Penjual akan mengonfirmasi setelah uang diterima.</div>';
     localStorage.setItem('pakadeLastOrder', newRef.key);
